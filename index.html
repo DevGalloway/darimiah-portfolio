@@ -17,8 +17,11 @@
   <main>
     <section>
       <h2>Welcome to My Portfolio</h2>
-
-      <p>
+      <Button id="toggleButton" aria-expanded="true">
+        Hide Welcome Message
+      </Button>
+      
+      <p id="welcome-message">
         I'm Darimiah galloway, an IT student interested in cybersecurity. My goal is to build a career in technology and create a better life for me and my siblings.
       </p>
     </section>
@@ -27,5 +30,21 @@
   <footer>
     <p>&copy; 2026 Darimiah galloway</p>
   </footer>
+  <script>
+  const toggleButton = document.querySelector("#toggleButton");
+  const welcomemessage = document.querySelector("#welcomemessage");
+
+  toggleButton.addEventListener("click", function() {
+    if (welcomeMessage.hidden) {
+      welcomeMessage.hidden = false;
+      toggleButton.textContent = "Hide Welcome Message";
+      toggleButton.setAttribute("aria-expanded", "true");
+    } else {
+      welcomeMessage.hidden = true;
+      toggleButton.textContent = "Show Welcome Message";
+      toggleButton.setAttribute("aria-expanded", "false");
+    }
+  }};
+  </script>
 </body>
 </html>
