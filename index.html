@@ -35,7 +35,7 @@
         <label for="email">Email:</label>
         <input type="email" id="email" required>
         <p id="email-error" aria-live="polite"></p>
-
+        <p id="success-message" aria-live="polite"></p>
         <button type="submit">Send Message</button>
       </form>
     </section>
@@ -69,13 +69,20 @@ contactForm.addEventListener("submit", function(event) {
 
     const nameError = document.querySelector("#name-error");
     const emailError = document.querySelector("#email-error");
+    const successMessage = document.querySelector(#success-message");
+    name.addEventListener("input", function() {
+      nameError.textContent = "";
+    });
+    email.addEventListener("input", function() {
+      emailError.textContent = "";
+    });
 
     nameError.textContent = "";
     emailError.textContent = "";
 
     let valid = true;
 
-    if (name.value.trim() === "") {
+   if (name.value.trim() === "") {
         nameError.textContent = "Please enter your name.";
         valid = false;
     }
@@ -86,7 +93,11 @@ contactForm.addEventListener("submit", function(event) {
     }
 
     if (valid) {
+      else {
+    return;
+}
         alert("Your form is ready!");
+      
     }
 });
 
